@@ -30,8 +30,8 @@ importers:
         specifier: ^1.4.3
         version: 1.4.3
       pinia:
-        specifier: ^4.1.0
-        version: 4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.44)
+        specifier: ^4.1.1
+        version: 4.1.1(@vue/devtools-api@8.2.1)(vue@3.5.44)
       qs:
         specifier: ^6.17.1
         version: 6.17.1
@@ -55,7 +55,7 @@ importers:
         version: 11.4.18(vue@3.5.44)
       vue-router:
         specifier: ^5.7.5
-        version: 5.7.5(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.44))(rolldown@1.2.16)(rollup@4.60.1)(vite@8.3.5(jiti@2.6.1)(sass@1.107.1)(yaml@2.9.0))(vue@3.5.44)
+        version: 5.7.5(@vue/compiler-sfc@3.5.47)(pinia@4.1.1(@vue/devtools-api@8.2.1)(vue@3.5.44))(rolldown@1.2.16)(rollup@4.60.1)(vite@8.3.5(jiti@2.6.1)(sass@1.107.1)(yaml@2.9.0))(vue@3.5.44)
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^6.0.10
@@ -1772,9 +1772,6 @@ packages:
   normalize-wheel-es@1.2.0:
     resolution: {integrity: sha512-Wj7+EJQ8mSuXr2iWfnujrimU35R2W4FAErEyTmJoJ7ucwTn2hOUSsRehMb5RSYkxXGTM7Y9QpvPmp++w5ftoJw==}
 
-  nostics@1.3.0:
-    resolution: {integrity: sha512-wzRsrJwNlFbqIRQt8aCeL2WE8USip/uuvGSOZV1D02CxX8ABTMbw8IywKjH7yWHETMXbWJI4OBpihg9rmz2Vyg==}
-
   nostics@1.4.0:
     resolution: {integrity: sha512-WjXHOuNuzY3MPKOoCT2zL1Sa3cS2mOUe4o8F94JvBOH2cGfyNItbQmCb2pNHIxoodd5O+vtmmHq7PoSZVGgCHA==}
 
@@ -1877,8 +1874,8 @@ packages:
     resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
     engines: {node: '>=12'}
 
-  pinia@4.1.0:
-    resolution: {integrity: sha512-+5/HMuVjYQfKlCD5xQ7zfXn1xUzYFEa7pd0DQK5SaMfZCaFRTHlaH/c02N1FoGOdlzSiwf5EOPgJx//1QDw6gw==}
+  pinia@4.1.1:
+    resolution: {integrity: sha512-ChgJwWN8iY/HDE2RISf+DXwmmjGhi9D6r6H5hcoesQmqoQQO34ufiwUN0kNT6NGM0DlQMlPdVWo+wnbTQG+Z/A==}
     peerDependencies:
       '@vue/devtools-api': ^8.2.1
       typescript: '>=5.6.0'
@@ -4306,8 +4303,6 @@ snapshots:
 
   normalize-wheel-es@1.2.0: {}
 
-  nostics@1.3.0: {}
-
   nostics@1.4.0: {}
 
   object-inspect@1.13.4: {}
@@ -4423,10 +4418,10 @@ snapshots:
 
   picomatch@4.0.7: {}
 
-  pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.44):
+  pinia@4.1.1(@vue/devtools-api@8.2.1)(vue@3.5.44):
     dependencies:
       '@vue/devtools-api': 8.2.1
-      nostics: 1.3.0
+      nostics: 1.4.0
       vue: 3.5.44
 
   pkg-dir@5.0.0:
@@ -5079,7 +5074,7 @@ snapshots:
       '@vue/devtools-api': 6.6.4
       vue: 3.5.44
 
-  vue-router@5.7.5(@vue/compiler-sfc@3.5.47)(pinia@4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.44))(rolldown@1.2.16)(rollup@4.60.1)(vite@8.3.5(jiti@2.6.1)(sass@1.107.1)(yaml@2.9.0))(vue@3.5.44):
+  vue-router@5.7.5(@vue/compiler-sfc@3.5.47)(pinia@4.1.1(@vue/devtools-api@8.2.1)(vue@3.5.44))(rolldown@1.2.16)(rollup@4.60.1)(vite@8.3.5(jiti@2.6.1)(sass@1.107.1)(yaml@2.9.0))(vue@3.5.44):
     dependencies:
       '@vue-macros/common': 3.1.4(vue@3.5.44)
       '@vue/devtools-api': 8.2.1
@@ -5100,7 +5095,7 @@ snapshots:
       vue: 3.5.44
     optionalDependencies:
       '@vue/compiler-sfc': 3.5.47
-      pinia: 4.1.0(@vue/devtools-api@8.2.1)(vue@3.5.44)
+      pinia: 4.1.1(@vue/devtools-api@8.2.1)(vue@3.5.44)
       vite: 8.3.5(jiti@2.6.1)(sass@1.107.1)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@farmfe/core'
